@@ -11,6 +11,7 @@ macro_rules! for_each_op {
             BuildPaths,
             EnsurePath,
             AddTempRoot,
+            AddIndirectRoot,
             FindRoots,
             SetOptions,
             CollectGarbage,

@@ -111,6 +111,8 @@ pub enum WorkerOp {
     EnsurePath(Plain<StorePath>, Resp<u64>),
     #[tagged_serde = 11]
     AddTempRoot(Plain<StorePath>, Resp<u64>),
+    #[tagged_serde = 12]
+    AddIndirectRoot(Plain<NixString>, Resp<u64>),
     #[tagged_serde = 14]
     FindRoots(Plain<()>, Resp<FindRootsResponse>),
     #[tagged_serde = 19]
@@ -166,6 +168,7 @@ macro_rules! for_each_op {
             BuildPaths,
             EnsurePath,
             AddTempRoot,
+            AddIndirectRoot,
             FindRoots,
             SetOptions,
             CollectGarbage,
